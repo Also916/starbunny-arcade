@@ -1,5 +1,5 @@
 const prefix='starbunny-'+self.registration.scope+'-'
-const version=prefix+'91a82cfb0ef95810'
+const version=prefix+'c3fcd3da5165aa40'
 const home=self.registration.scope
 const resources=['manifest.webmanifest','star-192.png','star-512.png'].map(file=>new URL(file,home).href)
 self.addEventListener('install',event=>event.waitUntil((async()=>{
