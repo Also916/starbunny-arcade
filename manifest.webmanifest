@@ -1,0 +1,14 @@
+{
+  "name":"星兔弹珠厅",
+  "short_name":"星兔弹珠",
+  "lang":"zh-CN",
+  "start_url":"./",
+  "scope":"./",
+  "display":"standalone",
+  "theme_color":"#301852",
+  "background_color":"#23163c",
+  "icons":[
+    {"src":"./star-192.png","sizes":"192x192","type":"image/png"},
+    {"src":"./star-512.png","sizes":"512x512","type":"image/png"}
+  ]
+}
